@@ -55,11 +55,11 @@ def render_files(platform):
     lang = lang.replace("__PUBLISHER__", PUBLISHER)
     compose = (src / "docker-compose.yml").read_text(encoding="utf-8")
     compose = compose.replace("__APP_ID__", APP_ID)
-    icon = (src / f"{KEY}.png").read_bytes()
+    icon = (src / f"{KEY}.svg").read_bytes()
     return {
         "config.ini": config_ini(platform),
         f"{APP_ID}.lang": lang,
-        f"{APP_ID}.svg": icon,  # portal: .svg name, PNG content
+        f"{APP_ID}.svg": icon,
         "docker-compose.yml": compose,
     }
 
