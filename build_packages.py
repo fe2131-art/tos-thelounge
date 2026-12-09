@@ -21,7 +21,7 @@ PLATFORMS = ("x86_64", "aarch64")
 def config_ini(platform):
     cfg = {
         "id": APP_ID,
-        "icon": f"/images/icons/{APP_ID}.svg",
+        "icon": f"/images/icons/{APP_ID}.png",
         "publisher": PUBLISHER,
         "path": "http://${ip}:%d" % HOST_PORT,
         "exec": True,
@@ -55,11 +55,11 @@ def render_files(platform):
     lang = lang.replace("__PUBLISHER__", PUBLISHER)
     compose = (src / "docker-compose.yml").read_text(encoding="utf-8")
     compose = compose.replace("__APP_ID__", APP_ID)
-    icon = (src / f"{KEY}.svg").read_text(encoding="utf-8")
+    icon = (src / f"{KEY}.png").read_bytes()
     return {
         "config.ini": config_ini(platform),
         f"{APP_ID}.lang": lang,
-        f"{APP_ID}.svg": icon,
+        f"{APP_ID}.png": icon,
         "docker-compose.yml": compose,
     }
 
@@ -69,7 +69,9 @@ def write_tar(tar_path, files):
         with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as gz:
             with tarfile.open(fileobj=gz, mode="w") as tar:
                 for name in sorted(files):
-                    data = files[name].encode("utf-8")
+                    data = files[name]
+                    if isinstance(data, str):
+                        data = data.encode("utf-8")
                     info = tarfile.TarInfo(name)
                     info.size = len(data)
                     info.mtime = 0
