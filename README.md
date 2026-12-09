@@ -34,7 +34,7 @@ The submitted package
 architecture) contains `config.ini`,
 `docker-compose.yml`,
 `thelounge-fe2131art.lang` and
-`thelounge-fe2131art.png`. Run
+`thelounge-fe2131art.svg (PNG image content, as the portal Icon Compliance check requires)`. Run
 `python3 build_packages.py` to rebuild both
 architecture archives deterministically into
 `dist/`; the rebuild is byte-identical to the

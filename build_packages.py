@@ -21,7 +21,7 @@ PLATFORMS = ("x86_64", "aarch64")
 def config_ini(platform):
     cfg = {
         "id": APP_ID,
-        "icon": f"/images/icons/{APP_ID}.png",
+        "icon": f"/images/icons/{APP_ID}.svg",
         "publisher": PUBLISHER,
         "path": "http://${ip}:%d" % HOST_PORT,
         "exec": True,
@@ -59,7 +59,7 @@ def render_files(platform):
     return {
         "config.ini": config_ini(platform),
         f"{APP_ID}.lang": lang,
-        f"{APP_ID}.png": icon,
+        f"{APP_ID}.svg": icon,  # portal: .svg name, PNG content
         "docker-compose.yml": compose,
     }
 
