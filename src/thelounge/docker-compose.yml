@@ -1,0 +1,72 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official The Lounge image (thelounge/thelounge
+    # on Docker Hub), version-pinned to 4.5.2 for
+    # amd64 and arm64 (verified from the registry
+    # index), not latest. A modern web IRC client in
+    # one container: it stays connected to the IRC
+    # networks you configure and keeps channel
+    # scrollback. No external database is needed;
+    # configuration, users and logs live in
+    # /var/opt/thelounge.
+    image: thelounge/thelounge:4.5.2
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is THELOUNGE_HOME: it
+      # holds config.js (created from the upstream
+      # defaults on first start, private mode),
+      # users/ (account files), logs/ and the initial
+      # .password file (see the entrypoint below). An
+      # empty folder is safe: first start creates the
+      # configuration and the admin account (verified
+      # live).
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/opt/thelounge
+    # Web UI port only (9000 inside the container).
+    ports:
+      - "18185:9000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The Lounge runs in private mode by default
+    # (login required) and ships no default account:
+    # users are normally created with the interactive
+    # `thelounge add` CLI, which a TOS user cannot
+    # run. So this entrypoint seeds the first account
+    # non-interactively instead: on first start it
+    # generates a random password, saves it as
+    # .password in the TOS data folder (mode 600) and
+    # creates the admin user with it via the official
+    # CLI (`thelounge add admin --password ...`,
+    # verified live); later starts skip seeding
+    # because users/admin.json exists. No credential
+    # is packaged and public (no-login) mode is never
+    # enabled. Sign in as admin with the .password
+    # value and change the password afterwards; the
+    # file is not updated when you do. It serves
+    # plain HTTP and connects out to the IRC servers
+    # you configure, so use it only on a trusted LAN
+    # and never expose it to the internet (see the
+    # .lang).
+    entrypoint: ["sh", "-c", "mkdir -p /var/opt/thelounge/users; if [ ! -e /var/opt/thelounge/users/admin.json ]; then if [ ! -s /var/opt/thelounge/.password ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /var/opt/thelounge/.password && chmod 600 /var/opt/thelounge/.password; fi; thelounge add admin --password $$(cat /var/opt/thelounge/.password) --save-logs || exit 1; fi; exec thelounge start"]
+    healthcheck:
+      # The image ships NO healthcheck of its own, so
+      # the compose adds one: / answers 200 (the login
+      # page) once the server is up. The image is
+      # Alpine-based and ships busybox wget (verified
+      # live). Proxy variables are unset first so the
+      # probe always goes directly to loopback even if
+      # the host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:9000/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18185
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the The Lounge TOS 7 Docker application.
+# File name MUST be: thelounge.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge 是运行在您的 TerraMaster NAS 上的现代 Web IRC 客户端，全部在单个容器内，可持续连接您配置的 IRC 网络并保存频道回滚记录。基于官方 thelounge/thelounge Docker Hub 容器镜像打包（MIT）。配置、用户和日志保存在应用数据文件夹中，无需外部数据库。它以私有模式运行（需要登录，绝不公开）：首次启动时会创建一个 admin 账户，随机生成的密码保存在应用数据文件夹的 .password 文件中——请以 admin 身份使用该密码登录，之后修改密码。它使用明文 HTTP 并会对外连接您配置的 IRC 服务器，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 70 MB。"
+
+[zh-hk]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge 是運行在您的 TerraMaster NAS 上的現代 Web IRC 用戶端，全部在單個容器內，可持續連接您設定的 IRC 網絡並保存頻道回溯記錄。基於官方 thelounge/thelounge Docker Hub 容器映像打包（MIT）。設定、用戶和日誌保存在應用程式資料夾中，無需外部資料庫。它以私有模式運行（需要登入，絕不公開）：首次啟動時會建立一個 admin 帳戶，隨機生成的密碼保存在應用程式資料夾的 .password 檔案中——請以 admin 身份使用該密碼登入，之後修改密碼。它使用明文 HTTP 並會對外連接您設定的 IRC 伺服器，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 70 MB。"
+
+[en-us]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge is a modern web IRC client that stays connected to your IRC networks and keeps channel scrollback, in a single container on your TerraMaster NAS. Packaged from the official thelounge/thelounge Docker Hub container image (MIT). Configuration, users and logs are stored in the app data folder; no external database is needed. It runs in private mode (login required, never public): on first start an admin account is created with a randomly generated password saved as .password in the app data folder - sign in as admin with that password and change it afterwards. It serves plain HTTP and connects out to the IRC servers you configure, so use it only on a trusted LAN and never expose it to the internet. First download about 70 MB."
+
+[ko-kr]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge는 TerraMaster NAS의 단일 컨테이너에서 실행되는 현대적인 웹 IRC 클라이언트로, 설정한 IRC 네트워크에 계속 연결되어 채널 스크롤백을 보관합니다. 공식 thelounge/thelounge Docker Hub 컨테이너 이미지(MIT)를 기반으로 패키징되었습니다. 설정, 사용자, 로그는 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요 없습니다. 비공개 모드(로그인 필수, 공개 모드 아님)로 실행됩니다: 첫 시작 시 무작위 생성된 비밀번호로 admin 계정이 만들어지고 비밀번호는 앱 데이터 폴더의 .password 파일에 저장됩니다. 해당 비밀번호로 admin으로 로그인한 뒤 비밀번호를 변경하세요. 평문 HTTP를 사용하고 설정한 IRC 서버에 외부 연결하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 70 MB."
+
+[ja-jp]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge は、TerraMaster NAS 上の単一コンテナで動作するモダンな Web IRC クライアントです。設定した IRC ネットワークへ常時接続し、チャンネルのスクロールバックを保持します。公式 thelounge/thelounge Docker Hub コンテナイメージ（MIT）からパッケージングされています。設定・ユーザー・ログはアプリデータフォルダに保存され、外部データベースは不要です。プライベートモード（ログイン必須、公開モードにはなりません）で動作します。初回起動時にランダム生成パスワードで admin アカウントが作成され、パスワードはアプリデータフォルダの .password ファイルに保存されます。そのパスワードで admin としてログインし、後でパスワードを変更してください。平文 HTTP で、設定した IRC サーバへ外部接続するため、信頼できる LAN でのみ使用し、インターネットへ公開しないでください。初回ダウンロード約 70 MB。"
+
+[de-de]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge ist ein moderner Web-IRC-Client, der mit Ihren IRC-Netzwerken verbunden bleibt und den Kanalverlauf aufbewahrt, in einem einzigen Container auf Ihrem TerraMaster NAS. Paketiert aus dem offiziellen thelounge/thelounge Docker-Hub-Container-Image (MIT). Konfiguration, Benutzer und Logs werden im App-Datenordner gespeichert; keine externe Datenbank nötig. Er läuft im privaten Modus (Anmeldung erforderlich, niemals öffentlich): Beim ersten Start wird ein admin-Konto mit einem zufällig generierten Passwort erstellt, das als .password im App-Datenordner gespeichert wird - melden Sie sich damit als admin an und ändern Sie das Passwort danach. Er nutzt unverschlüsseltes HTTP und verbindet sich nach außen mit den von Ihnen konfigurierten IRC-Servern, verwenden Sie ihn daher nur in einem vertrauenswürdigen LAN und stellen Sie ihn niemals ins Internet. Erster Download ca. 70 MB."
+
+[fr-fr]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge est un client IRC web moderne qui reste connecté à vos réseaux IRC et conserve l'historique des canaux, dans un seul conteneur sur votre NAS TerraMaster. Empaqueté à partir de l'image de conteneur officielle thelounge/thelounge de Docker Hub (MIT). La configuration, les utilisateurs et les journaux sont stockés dans le dossier de données de l'application ; aucune base de données externe n'est nécessaire. Il fonctionne en mode privé (connexion requise, jamais public) : au premier démarrage, un compte admin est créé avec un mot de passe généré aléatoirement, enregistré sous le nom .password dans le dossier de données - connectez-vous en tant qu'admin avec ce mot de passe, puis changez-le. Il sert du HTTP en clair et se connecte aux serveurs IRC que vous configurez : utilisez-le uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Premier téléchargement environ 70 Mo."
+
+[it-it]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge è un moderno client IRC web che resta connesso alle tue reti IRC e conserva la cronologia dei canali, in un singolo container sul tuo NAS TerraMaster. Pacchettizzato dall'immagine container ufficiale thelounge/thelounge di Docker Hub (MIT). Configurazione, utenti e log sono salvati nella cartella dati dell'app; non serve alcun database esterno. Funziona in modalità privata (accesso richiesto, mai pubblica): al primo avvio viene creato un account admin con una password generata casualmente, salvata come .password nella cartella dati dell'app: accedi come admin con quella password e poi cambiala. Usa HTTP in chiaro e si connette ai server IRC che configuri, quindi usalo solo su una LAN fidata e non esporlo mai a internet. Primo download circa 70 MB."
+
+[es-es]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge es un cliente IRC web moderno que se mantiene conectado a tus redes IRC y conserva el historial de los canales, en un único contenedor en tu NAS TerraMaster. Empaquetado desde la imagen de contenedor oficial thelounge/thelounge de Docker Hub (MIT). La configuración, los usuarios y los registros se guardan en la carpeta de datos de la aplicación; no se necesita ninguna base de datos externa. Funciona en modo privado (inicio de sesión obligatorio, nunca público): en el primer arranque se crea una cuenta admin con una contraseña generada aleatoriamente, guardada como .password en la carpeta de datos: inicia sesión como admin con esa contraseña y cámbiala después. Sirve HTTP sin cifrar y se conecta a los servidores IRC que configures, así que úsalo solo en una LAN de confianza y nunca lo expongas a internet. Primera descarga de unos 70 MB."
+
+[hu-hu]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "A The Lounge egy modern webes IRC-kliens, amely kapcsolatban marad az IRC-hálózataival és megőrzi a csatornák előzményeit, egyetlen konténerben a TerraMaster NAS-án. A hivatalos thelounge/thelounge Docker Hub konténerképből csomagolva (MIT). A konfiguráció, a felhasználók és a naplók az alkalmazás adatkönyvtárában tárolódnak; külső adatbázis nem szükséges. Privát módban fut (bejelentkezés szükséges, soha nem nyilvános): az első indításkor admin fiók jön létre véletlenszerűen generált jelszóval, amely .password néven az alkalmazás adatkönyvtárába kerül - jelentkezzen be adminként ezzel a jelszóval, majd változtassa meg. Titkosítatlan HTTP-t szolgál ki és kapcsolódik az Ön által beállított IRC-kiszolgálókhoz, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés kb. 70 MB."
+
+[pl-pl]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge to nowoczesny internetowy klient IRC, który utrzymuje połączenie z Twoimi sieciami IRC i przechowuje historię kanałów, w jednym kontenerze na Twoim NAS-ie TerraMaster. Spakowany z oficjalnego obrazu kontenera thelounge/thelounge z Docker Hub (MIT). Konfiguracja, użytkownicy i dzienniki są przechowywane w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych. Działa w trybie prywatnym (wymagane logowanie, nigdy publiczny): przy pierwszym uruchomieniu tworzone jest konto admin z losowo wygenerowanym hasłem zapisanym jako .password w folderze danych aplikacji - zaloguj się jako admin tym hasłem, a potem je zmień. Udostępnia niezaszyfrowany HTTP i łączy się z skonfigurowanymi serwerami IRC, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Pierwsze pobranie ok. 70 MB."
+
+[tr-tr]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge, TerraMaster NAS'ınızdaki tek bir kapsayıcıda çalışan, IRC ağlarınıza bağlı kalan ve kanal geçmişini saklayan modern bir web IRC istemcisidir. Resmi thelounge/thelounge Docker Hub kapsayıcı görüntüsünden paketlenmiştir (MIT). Yapılandırma, kullanıcılar ve günlükler uygulama veri klasöründe saklanır; harici veritabanı gerekmez. Özel modda çalışır (oturum açma zorunludur, asla herkese açık değildir): ilk başlatmada rastgele oluşturulan bir parolayla admin hesabı oluşturulur ve parola uygulama veri klasöründe .password olarak kaydedilir - bu parolayla admin olarak oturum açın ve ardından parolayı değiştirin. Düz HTTP sunar ve yapılandırdığınız IRC sunucularına dış bağlantı kurar; bu nedenle yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 70 MB."
+
+[ru-ru]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge — современный веб-клиент IRC, который остаётся подключённым к вашим сетям IRC и сохраняет историю каналов, в одном контейнере на вашем NAS TerraMaster. Собран из официального образа контейнера thelounge/thelounge с Docker Hub (MIT). Конфигурация, пользователи и журналы хранятся в папке данных приложения; внешняя база данных не нужна. Работает в частном режиме (требуется вход, никогда не публичный): при первом запуске создаётся учётная запись admin со случайно сгенерированным паролем, сохранённым как .password в папке данных приложения, — войдите как admin с этим паролем и затем смените его. Использует незашифрованный HTTP и подключается к настроенным вами серверам IRC, поэтому используйте только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 70 МБ."
+
+[pt-pt]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "O The Lounge é um cliente IRC web moderno que se mantém ligado às suas redes IRC e guarda o histórico dos canais, num único contentor no seu NAS TerraMaster. Empacotado a partir da imagem de contentor oficial thelounge/thelounge do Docker Hub (MIT). A configuração, os utilizadores e os registos são guardados na pasta de dados da aplicação; não é necessária nenhuma base de dados externa. Funciona em modo privado (início de sessão obrigatório, nunca público): no primeiro arranque é criada uma conta admin com uma palavra-passe gerada aleatoriamente, guardada como .password na pasta de dados da aplicação - inicie sessão como admin com essa palavra-passe e altere-a depois. Serve HTTP simples e liga-se aos servidores IRC que configurar, por isso utilize-o apenas numa LAN de confiança e nunca o exponha à internet. Primeira transferência de cerca de 70 MB."
+
+[cs-cz]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge je moderní webový IRC klient, který zůstává připojený k vašim IRC sítím a uchovává historii kanálů, v jediném kontejneru na vašem NASu TerraMaster. Zabalen z oficiálního kontejnerového obrazu thelounge/thelounge z Docker Hubu (MIT). Konfigurace, uživatelé a protokoly jsou uloženy ve složce dat aplikace; není potřeba žádná externí databáze. Běží v soukromém režimu (přihlášení je vyžadováno, nikdy veřejný): při prvním spuštění se vytvoří účet admin s náhodně vygenerovaným heslem uloženým jako .password ve složce dat aplikace - přihlaste se jako admin tímto heslem a poté si heslo změňte. Poskytuje nešifrované HTTP a připojuje se k serverům IRC, které nakonfigurujete, proto jej používejte pouze v důvěryhodné LAN a nikdy jej nevystavujte internetu. První stažení asi 70 MB."
+
+[da-dk]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge er en moderne web-IRC-klient, der forbliver forbundet til dine IRC-netværk og bevarer kanalernes historik, i én enkelt container på din TerraMaster NAS. Pakket fra det officielle thelounge/thelounge Docker Hub-containerimage (MIT). Konfiguration, brugere og logfiler gemmes i appens datamappe; der er ikke brug for en ekstern database. Den kører i privat tilstand (login påkrævet, aldrig offentlig): Ved første start oprettes en admin-konto med en tilfældigt genereret adgangskode, der gemmes som .password i appens datamappe - log ind som admin med den adgangskode, og skift den bagefter. Den serverer ukrypteret HTTP og forbinder ud til de IRC-servere, du konfigurerer, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Første download ca. 70 MB."
+
+[nl-nl]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge is een moderne web-IRC-client die verbonden blijft met je IRC-netwerken en de kanaalgeschiedenis bewaart, in één container op je TerraMaster NAS. Verpakt vanuit de officiële thelounge/thelounge Docker Hub-containerimage (MIT). Configuratie, gebruikers en logboeken worden opgeslagen in de gegevensmap van de app; er is geen externe database nodig. Het draait in privémodus (inloggen vereist, nooit openbaar): bij de eerste start wordt een admin-account aangemaakt met een willekeurig gegenereerd wachtwoord dat als .password in de gegevensmap van de app wordt opgeslagen - log daarmee in als admin en wijzig het wachtwoord daarna. Het serveert onversleuteld HTTP en verbindt naar buiten met de IRC-servers die je configureert, dus gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 70 MB."
+
+[nb-no]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge er en moderne nettbasert IRC-klient som forblir tilkoblet IRC-nettverkene dine og tar vare på kanalhistorikken, i én enkelt container på TerraMaster NAS-en din. Pakket fra det offisielle thelounge/thelounge Docker Hub-containerbildet (MIT). Konfigurasjon, brukere og logger lagres i appens datamappe; det trengs ingen ekstern database. Den kjører i privat modus (innlogging kreves, aldri offentlig): Ved første oppstart opprettes en admin-konto med et tilfeldig generert passord som lagres som .password i appens datamappe - logg inn som admin med det passordet og endre det etterpå. Den serverer ukryptert HTTP og kobler seg ut til IRC-serverne du konfigurerer, så bruk den bare på et pålitelig LAN og eksponer den aldri for internett. Første nedlasting ca. 70 MB."
+
+[sv-se]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge är en modern webb-IRC-klient som förblir ansluten till dina IRC-nätverk och behåller kanalernas historik, i en enda container på din TerraMaster NAS. Paketerad från den officiella thelounge/thelounge Docker Hub-containeravbildningen (MIT). Konfiguration, användare och loggar lagras i appens datamapp; ingen extern databas behövs. Den körs i privat läge (inloggning krävs, aldrig offentlig): Vid första start skapas ett admin-konto med ett slumpmässigt genererat lösenord som sparas som .password i appens datamapp - logga in som admin med det lösenordet och byt det efteråt. Den serverar okrypterad HTTP och ansluter utåt till de IRC-servrar du konfigurerar, så använd den bara på ett pålitligt LAN och exponera den aldrig mot internet. Första nedladdningen ca 70 MB."
+
+[el-gr]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "Το The Lounge είναι ένας σύγχρονος web πελάτης IRC που παραμένει συνδεδεμένος στα δίκτυα IRC σας και διατηρεί το ιστορικό των καναλιών, σε ένα μόνο κοντέινερ στο TerraMaster NAS σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ thelounge/thelounge του Docker Hub (MIT). Η διαμόρφωση, οι χρήστες και τα αρχεία καταγραφής αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής· δεν χρειάζεται εξωτερική βάση δεδομένων. Λειτουργεί σε ιδιωτική λειτουργία (απαιτείται σύνδεση, ποτέ δημόσια): κατά την πρώτη εκκίνηση δημιουργείται λογαριασμός admin με τυχαία παραγόμενο κωδικό πρόσβασης, αποθηκευμένο ως .password στον φάκελο δεδομένων της εφαρμογής - συνδεθείτε ως admin με αυτόν τον κωδικό και αλλάξτε τον στη συνέχεια. Παρέχει απλό HTTP και συνδέεται προς τα έξω με τους διακομιστές IRC που διαμορφώνετε, επομένως χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέσετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 70 MB."
+
+[ro-ro]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge este un client IRC web modern care rămâne conectat la rețelele dvs. IRC și păstrează istoricul canalelor, într-un singur container pe NAS-ul dvs. TerraMaster. Împachetat din imaginea oficială de container thelounge/thelounge de pe Docker Hub (MIT). Configurația, utilizatorii și jurnalele sunt stocate în folderul de date al aplicației; nu este necesară nicio bază de date externă. Rulează în mod privat (autentificare obligatorie, niciodată public): la prima pornire se creează un cont admin cu o parolă generată aleatoriu, salvată ca .password în folderul de date al aplicației - autentificați-vă ca admin cu acea parolă și schimbați-o ulterior. Servește HTTP simplu și se conectează la serverele IRC pe care le configurați, așa că utilizați-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare aproximativ 70 MB."
+
+[th-th]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge คือไคลเอนต์ IRC บนเว็บที่ทันสมัย ซึ่งเชื่อมต่อกับเครือข่าย IRC ของคุณตลอดเวลาและเก็บประวัติช่องไว้ ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ทางการ thelounge/thelounge บน Docker Hub (MIT) การกำหนดค่า ผู้ใช้ และบันทึกจะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป ไม่จำเป็นต้องใช้ฐานข้อมูลภายนอก ทำงานในโหมดส่วนตัว (ต้องเข้าสู่ระบบ ไม่เคยเป็นสาธารณะ): เมื่อเริ่มครั้งแรก จะสร้างบัญชี admin ด้วยรหัสผ่านที่สุ่มสร้างและบันทึกเป็น .password ในโฟลเดอร์ข้อมูลของแอป โปรดเข้าสู่ระบบเป็น admin ด้วยรหัสผ่านนั้น แล้วเปลี่ยนรหัสผ่านภายหลัง ใช้ HTTP แบบธรรมดาและเชื่อมต่อออกไปยังเซิร์ฟเวอร์ IRC ที่คุณกำหนดค่า ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 70 MB"
+
+[vi-vn]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge là một ứng dụng IRC trên web hiện đại, luôn kết nối với các mạng IRC của bạn và lưu giữ lịch sử kênh, trong một container duy nhất trên NAS TerraMaster của bạn. Được đóng gói từ image container chính thức thelounge/thelounge trên Docker Hub (MIT). Cấu hình, người dùng và nhật ký được lưu trong thư mục dữ liệu của ứng dụng; không cần cơ sở dữ liệu bên ngoài. Nó chạy ở chế độ riêng tư (yêu cầu đăng nhập, không bao giờ công khai): khi khởi động lần đầu, một tài khoản admin được tạo với mật khẩu tạo ngẫu nhiên, lưu dưới tên .password trong thư mục dữ liệu của ứng dụng - hãy đăng nhập với tư cách admin bằng mật khẩu đó và đổi mật khẩu sau. Nó phục vụ HTTP thuần và kết nối ra các máy chủ IRC mà bạn cấu hình, vì vậy chỉ sử dụng trong LAN đáng tin cậy và không bao giờ đưa ra internet. Lần tải đầu tiên khoảng 70 MB."
+
+[id-id]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge adalah klien IRC web modern yang tetap terhubung ke jaringan IRC Anda dan menyimpan riwayat saluran, dalam satu kontainer di NAS TerraMaster Anda. Dikemas dari image kontainer resmi thelounge/thelounge di Docker Hub (MIT). Konfigurasi, pengguna, dan log disimpan di folder data aplikasi; tidak diperlukan database eksternal. Berjalan dalam mode privat (wajib masuk, tidak pernah publik): pada awal pertama, akun admin dibuat dengan kata sandi yang dihasilkan secara acak dan disimpan sebagai .password di folder data aplikasi - masuk sebagai admin dengan kata sandi tersebut lalu ubah kata sandi setelahnya. Menyajikan HTTP biasa dan terhubung keluar ke server IRC yang Anda konfigurasi, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 70 MB."
+
+[ar-sa]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge هو عميل IRC حديث على الويب يبقى متصلاً بشبكات IRC الخاصة بك ويحتفظ بسجل القنوات، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك. مُجمّع من صورة الحاوية الرسمية thelounge/thelounge على Docker Hub (MIT). تُحفظ الإعدادات والمستخدمون والسجلات في مجلد بيانات التطبيق؛ لا حاجة إلى قاعدة بيانات خارجية. يعمل في الوضع الخاص (تسجيل الدخول مطلوب، وليس عامًا أبدًا): عند أول تشغيل يُنشأ حساب admin بكلمة مرور مولّدة عشوائيًا تُحفظ باسم .password في مجلد بيانات التطبيق - سجّل الدخول كـ admin بتلك الكلمة ثم غيّرها بعد ذلك. يقدّم HTTP عاديًا ويتصل بخوادم IRC التي تُهيّئها، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 70 ميغابايت."
+
+[he-il]
+name = "The Lounge"
+auth = "__PUBLISHER__"
+descript = "The Lounge הוא לקוח IRC מודרני ברשת שנשאר מחובר לרשתות ה-IRC שלך ושומר את היסטוריית הערוצים, במכל יחיד על ה-TerraMaster NAS שלך. ארוז מתמונת המכל הרשמית thelounge/thelounge ב-Docker Hub (MIT). ההגדרות, המשתמשים והיומנים נשמרים בתיקיית הנתונים של היישום; אין צורך במסד נתונים חיצוני. הוא פועל במצב פרטי (נדרשת התחברות, לעולם לא ציבורי): בהפעלה הראשונה נוצר חשבון admin עם סיסמה שנוצרה באקראי ונשמרת בשם .password בתיקיית הנתונים של היישום - התחבר כ-admin עם הסיסמה הזו ושנה אותה לאחר מכן. הוא מגיש HTTP רגיל ומתחבר החוצה לשרתי ה-IRC שתגדיר, לכן השתמש בו רק ברשת LAN מהימנה ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-70 MB."
