@@ -14,15 +14,22 @@ services:
     image: thelounge/thelounge:4.5.2
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image runs as the node
+    # user (node:alpine base, thelounge CLI + server
+    # run unprivileged). The TOS installer chowns the
+    # data folder to this user. Boot check must confirm
+    # the image default user (registry lookup was
+    # blocked by the egress proxy at conversion time).
+    user: "node"
+    # The TOS data folder is THELOUNGE_HOME: it
+    # holds config.js (created from the upstream
+    # defaults on first start, private mode),
+    # users/ (account files), logs/ and the initial
+    # .password file (see the entrypoint below). An
+    # empty folder is safe: first start creates the
+    # configuration and the admin account (verified
+    # live).
     volumes:
-      # The TOS data folder is THELOUNGE_HOME: it
-      # holds config.js (created from the upstream
-      # defaults on first start, private mode),
-      # users/ (account files), logs/ and the initial
-      # .password file (see the entrypoint below). An
-      # empty folder is safe: first start creates the
-      # configuration and the admin account (verified
-      # live).
       - /Volume1/DockerAppData/__APP_ID__/data:/var/opt/thelounge
     # Web UI port only (9000 inside the container).
     ports:
